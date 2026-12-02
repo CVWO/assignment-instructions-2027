@@ -2,14 +2,14 @@
 
 ## Introduction
 
-Welcome to the CVWO Winter Assignment! Please find the PDF file of the assignment [here](https://github.com/CVWO/assignment-instructions-2026/raw/main/CVWO_Assignment_2026.pdf). This project is designed to provide a comprehensive introduction to web development, focusing on using React for frontend development and Go or Ruby on Rails for the backend. The core of this assignment involves creating a simple web forum that supports basic CRUD operations for threads and comments. Additionally, a tagging or categorization feature should be implemented to enhance organization. This assignment is a significant part of the selection process for joining CVWO next summer.
+Welcome to the CVWO Winter Assignment! The PDF file of the assignment is in the same repo [here](https://github.com/CVWO/assignment-instructions-2027/raw/main/CVWO_Assignment_2027.pdf). This project is designed to provide a comprehensive introduction to web development, focusing on using React for frontend development and Go for the backend. The core of this assignment involves creating a simple web forum that supports basic CRUD operations for threads and comments, and incorporates user accounts and authorisation. Additionally, a tagging or categorization feature should be implemented to enhance organization. **This assignment is a significant part of the selection process for joining CVWO next summer.**
 
 ## Submission Deadlines
 
-1. **Mid-Assignment Submission**: Due on 4th January 2026.
-   - Submission Link: [Mid-Assignment Submission Form](https://forms.gle/p3rvUJLTjh63Yp717)
-2. **Final Submission**: Due on 25th January 2026.
-   - Submission Link: [Final Submission Form](https://forms.gle/pe3hebdauuE3VJnV8)
+1. **Mid-Assignment Submission**: Due on 3rd January 2027.
+   - Submission Link: [Mid-Assignment Submission Form](https://forms.gle/mUuN24FAxc4froZm6)
+2. **Final Submission**: Due on 24th January 2027.
+   - Submission Link: [Final Submission Form](https://forms.gle/pPjoHtxYKQSwvo2U6)
 
 Please refer to the PDF file of the assignment for more detailed requirements.
 
@@ -21,9 +21,9 @@ Please refer to the PDF file of the assignment for more detailed requirements.
 
 - Feel free to add extra features to your web forum if you complete the basic requirements before the deadline.
 
-- General queries about CVWO or the assignment can be submitted via this form: [General Queries Form](https://forms.gle/8JCBfWZXYG6fwhvKA). Answers to frequently asked questions will be compiled [here](https://bit.ly/47Xfe0N). Please note that Go-, or React- specific questions will not be answered.
+- General queries about CVWO or the assignment can be submitted via this form: [General Queries Form](https://forms.gle/AWwdevkcgxpW2bHc8). Answers to frequently asked questions will be compiled [here](https://docs.google.com/spreadsheets/d/1IJGjaDbvtwEKh5T7TQm99BX8i9zeaeHQ6LkqbYTGD6k/edit?usp=sharing). Please note that Go-, or React- specific questions will not be answered.
 
-- For further inquiries, contact us at [cvwo.assignment@u.nus.edu](mailto:cvwo.assignment@u.nus.edu). You may also join the [Telegram announcement channel](https://t.me/CVWO_2526) to get timely updates.
+- For further inquiries, contact us at [cvwo.assignment@u.nus.edu](mailto:cvwo.assignment@u.nus.edu). You may also join the [Telegram announcement channel](https://t.me/CVWO_2627) to get timely updates.
 
 ## Wishing You Success
 
